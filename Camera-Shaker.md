@@ -1,8 +1,8 @@
 ***
 
-# Component
+# Inspector
 
-## Inspector Properties
+## Properties
 The Camera Shaker component has the following properties in the inspector window:
 
 | Property: | Description: |
@@ -44,7 +44,7 @@ Inherits from: [MonoBehaviour](https://docs.unity3d.com/ScriptReference/MonoBeha
 | YMaxShake | ``float`` | ``{ get; set; }`` Max shake displacement in the Y axis. |
 | ZMaxShake | ``float`` | ``{ get; set; }`` Max shake displacement in the Z axis. |
 | TraumaReductionTime | ``float`` | ``{ get; set; }`` Time in seconds that takes the Trauma to drop from 1 to 0. |
-| ScalingCurve | ``AnimationCurve`` | ``{ get; set; }`` Curve that defines how the amount of Trauma affects the shake. |
+| ScalingCurve | [``AnimationCurve``](https://docs.unity3d.com/ScriptReference/AnimationCurve.html) | ``{ get; set; }`` Curve that defines how the amount of Trauma affects the shake. |
 | PerlinNoiseScale | ``float`` | ``{ get; set; }`` Scale of the perlin noise map used to generate pseudo-random shake. Increasing this value increases the randomness of the camera shake. |
 
 

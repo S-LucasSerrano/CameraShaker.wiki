@@ -1,5 +1,12 @@
 ***
 
+# How it works
+Internally, the component has a ``trauma`` value that defines the current amount of camera shake. It is always between 0 and 1: at 0 the camera is not shaking, at 1 the camera is been displaced at the max shaking values. And the Shake **Scaling Curve** defines how the shake amount is interpolated between 0 and 1. I found that the one that comes by default, slowly getting from 0 to 1, is the one that feels better. Try different curves and values until the shake feels good for your game!
+
+Whenever one of the shaking functions is called, if the camera is already shaking, the ``trauma`` is simply changed. If there is no shake, a new shaking coroutine is started. This coroutine moves or rotates the camera every frame using, instead of just a random direction, the direction extracted from a perlin noise map; making each movement feel more connected to the next one, and the shake overall, more fiscal and organic. We add Time.DeltaTime to the noise coordinates each frame so the shakiness is frame-independent. If the noise map says that the camera should shake to the left now, and to right after 1 second, it's going to end up on the right when one second has passed, no matter the frames renderer within that second. More frames will only render more intermediate steps between left and right.
+
+***
+
 # Inspector
 
 ## Properties
@@ -16,11 +23,6 @@ The Camera Shaker component has the following properties in the inspector window
 | Trauma Reduction Time | Time in seconds that takes the ``Trauma`` to drop from 1 to 0. |
 | Shake Scaling Curve | Curve that defines how the amount of ``Trauma`` affects the shake. The curve must go from (0,0) to (1,1). |
 | Noise Scale | Scale of the Perlin noise map used to generate pseudo-random shake. Increasing this value increases the randomness of the camera shake between each frame. |
-
-## How it works
-Internally, the component has a ``trauma`` value that defines the current amount of camera shake. It is always between 0 and 1: at 0 the camera is not shaking, at 1 the camera is been displaced at the max shaking values. And the Shake **Scaling Curve** defines how the shake amount is interpolated between 0 and 1. I found that the one that comes by default, slowly getting from 0 to 1, is the one that feels better. Try different curves and values until the shake feels good for your game!
-
-Whenever one of the shaking functions is called, if the camera is already shaking, the ``trauma`` is simply changed. If there is no shake, a new shaking coroutine is started. This coroutine moves or rotates the camera every frame using, instead of just a random direction, the direction extracted from a perlin noise map; making each movement feel more connected to the next one, and the shake overall, more fiscal and organic. We add Time.DeltaTime to the noise coordinates each frame so the shakiness is frame-independent. If the noise map says that the camera should shake to the left now, and to right after 1 second, it's going to end up on the right when one second has passed, no matter the frames renderer within that second. More frames will only render more intermediate steps between left and right.
 
 ***
 
@@ -46,6 +48,23 @@ Inherits from: [MonoBehaviour](https://docs.unity3d.com/ScriptReference/MonoBeha
 | TraumaReductionTime | ``float`` | ``{ get; set; }`` Time in seconds that takes the Trauma to drop from 1 to 0. |
 | ScalingCurve | [``AnimationCurve``](https://docs.unity3d.com/ScriptReference/AnimationCurve.html) | ``{ get; set; }`` Curve that defines how the amount of Trauma affects the shake. |
 | PerlinNoiseScale | ``float`` | ``{ get; set; }`` Scale of the perlin noise map used to generate pseudo-random shake. Increasing this value increases the randomness of the camera shake. |
+
+## Public Methods
+| Method| Description |
+|-|-|
+| [AddShake]() | Increase the amount of camera shake. |
+| [AddLimitedShake]() | Increase the cam shake, but never more than a max value. |
+| [SetShake]() | Sets camera shake to a specific value. |
+| [AddShakeByDistance]() | Shake the camera based on the distance to a point. |
+
+### AddShake
+| Method| Description |
+|-|-|
+| float AddShake(float) | Increase the amount of camera shake. |
+#### AddShake(float)
+##### Parameters
+##### Returns
+
 
 
 

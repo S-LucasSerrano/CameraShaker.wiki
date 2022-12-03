@@ -6,7 +6,7 @@ The Camera Shaker component has the following properties in the inspector window
 |-|-|
 | Shake Type | Does the camera shake in 3D or 2D? |
 | - 3D | The shake makes the camera rotate on every axis. |
-| - 2D | The shake moves the camera in the X and Y axis, and rotates it in the Z. |
+| - 2D | The shake moves the camera on the X and Y axis, and rotates it on the Z. |
 | X Max Shake | Max shake displacement in the X axis. |
 | Y Max Shake | Max shake displacement in the Y axis. |
 | Z Max Shake | Max shake displacement in the Z axis. |

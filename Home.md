@@ -1,4 +1,4 @@
-# Camera Shaker | by S. Lucas Serrano
+## Camera Shaker | by S. Lucas Serrano
 
 This is a simple and easy-to-use Unity component to add juice and game feel to your games.
 

@@ -55,7 +55,7 @@ Inherits from: [MonoBehaviour](https://docs.unity3d.com/ScriptReference/MonoBeha
 | [AddShake]() | Increase the amount of camera shake. |
 | [AddLimitedShake]() | Increase the cam shake, but never more than a max value. |
 | [SetShake]() | Sets camera shake to a specific value. |
-| [AddShakeByDistance]() | Shake the camera based on the distance to a point. |
+| [AddShakeByDistance]() | Shake the camera based on its distance to a point. |
 
 
 

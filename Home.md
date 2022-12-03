@@ -1,6 +1,6 @@
 # Camera Shaker | by S. Lucas Serrano
 
-This is a simple and easy-to-use Unity component to add juice and game feel to your games.
+This is a simple and easy-to-use Unity component to add juice and game feel to your games. This component shakes the camera using, instead of just random directions, the direction extracted from a perlin noise map. Making each movement feel more connected to the next one, and the shake overall, more fiscal and organic.
 
 Download the Unity Package from [GitHub](https://github.com/S-LucasSerrano/CameraShaker) or [Itch.io](). You only need to download the Unity Package (.unitypackage) to import it into your project. Then, from Unity go to `Assets > Import Package > Custom Package`, and choose the downloaded file.
 

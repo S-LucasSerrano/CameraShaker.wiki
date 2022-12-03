@@ -1,1 +1,1 @@
-# CameraShaker.AddShake
+# CameraShaker.AddShake ``method``

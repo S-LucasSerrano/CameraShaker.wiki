@@ -3,7 +3,7 @@
 ## How it works
 Internally, the component has a ``trauma`` value that defines the current amount of camera shake. It’s always between 0 and 1: at 0 the camera is not shaking, at 1 the camera is been displaced at the max shaking values.
 
-Whenever one of the shaking functions is called, if the camera is already shaking the ``trauma`` is simply changed. If there is no shake, a new shaking coroutine is started. This coroutine moves or rotates the camera every frame using, instead of just a random direction, the direction extracted from a perlin noise map; making each movement feel more connected to the next one, and the shake overall, more fiscal and organic.
+Whenever one of the shaking functions is called, if the camera is already shaking. the ``trauma`` is simply changed. If there is no shake, a new shaking coroutine is started. This coroutine moves or rotates the camera every frame using, instead of just a random direction, the direction extracted from a perlin noise map; making each movement feel more connected to the next one, and the shake overall, more fiscal and organic.
 
 ***
 

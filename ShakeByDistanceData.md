@@ -2,7 +2,7 @@
 
 NameSpace: _none_
 
-Info used by the [AddShakeByDistance()]() function of the [CameraShaker](https://github.com/S-LucasSerrano/CameraShaker/wiki/CameraShaker).
+Info used by the [AddShakeByDistance()](https://github.com/S-LucasSerrano/CameraShaker/wiki/CameraShake.AddShakeByDistance) function of the [CameraShaker](https://github.com/S-LucasSerrano/CameraShaker/wiki/CameraShaker).
 
 # Inspector
 You can add a public instance of ``ShakeByDistanceData`` or add the attribute ``[SerializeField]`` to any of your Monobehaviour to make it editable from the inspector.

@@ -45,7 +45,7 @@ Inherits from: [MonoBehaviour](https://docs.unity3d.com/ScriptReference/MonoBeha
 ## Public Methods
 | Method| Description |
 |-|-|
-| [AddShake]() | Increase the amount of camera shake. |
+| [AddShake](https://github.com/S-LucasSerrano/CameraShaker/wiki/CameraShaker.AddShake) | Increase the amount of camera shake. |
 | [AddLimitedShake]() | Increase the cam shake, but never more than a max value. |
 | [SetShake]() | Sets camera shake to a specific value. |
 | [AddShakeByDistance]() | Shake the camera based on its distance to a point. |

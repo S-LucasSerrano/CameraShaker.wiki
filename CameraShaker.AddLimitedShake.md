@@ -1,4 +1,4 @@
-# [CameraShaker]().AddLimitedShake
+# [CameraShaker](https://github.com/S-LucasSerrano/CameraShaker/wiki/CameraShaker).AddLimitedShake
 ``Method``
 | Overload | Description |
 |-|-|

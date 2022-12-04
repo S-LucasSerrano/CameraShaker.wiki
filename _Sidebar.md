@@ -1,7 +1,12 @@
 - [Home]()
 - [CameraShaker]()
-	- [Inspector Properties]
-	- [Public Methods]
-		-[AddShake]
-		-[AddShake]
-		-[AddShake]
+	- [Inspector Properties]()
+	- [Public Properties]()
+	- [Public Methods]()
+		-[AddShake]()
+		-[AddLimitedShake]()
+		-[SetShake]()
+		-[AddShakeByDistance]()
+	- Definitions
+		-[ShakeType]()
+- [ShakeByDistanceData]()

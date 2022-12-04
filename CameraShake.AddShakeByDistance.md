@@ -5,6 +5,7 @@ Shake the camera based on the distance to a point.
 |-|-|
 | [AddShakeByDistance(Vector3, float, float, float, float, AnimationCurve)]() | Using a curve to define the amount of shake over distance. |
 
+
 ---
 
 ## AddShakeByDistance(Vector3, float, float, float, float, AnimationCurve)
@@ -15,6 +16,16 @@ Shake the camera based on the distance to a point.
 public void AddShakeByDistance(Vector3 origin, float minDistance, float maxDistance, float minMagnitude, float maxMagnitude, AnimationCurve distanceToShakeMappingCurve);
 ````
 
+---
+
+## AddShakeByDistance(Vector3, float, float, float, float)
+Shake the camera based on the distance to a point.
+- Reducing the shake linearly with the distance.
+
+````c#
+public void AddShakeByDistance(Vector3 origin, float minDistance, float maxDistance, float minMagnitude, float maxMagnitude);
+````
+
 ### Parameters
 | Parameter | Type | Description |
 |-|-|-|
@@ -23,4 +34,3 @@ public void AddShakeByDistance(Vector3 origin, float minDistance, float maxDista
 | maxDistance | ``float`` | If ``origin`` is over this distance, ``maxMagnrtude`` is added. |
 | minMagnitude | ``float`` | Magnitude added when ``origin`` is under ``minDistance``. |
 | maxMagnitude | ``float`` | Magnitude added when ``origin`` is over ``maxDistance``. |
-| distanceToShakeMappingCurve | ``AnimationCurve`` | The amount of shake to be added. Must be between 0 and 1. |

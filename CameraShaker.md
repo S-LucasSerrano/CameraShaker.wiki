@@ -1,5 +1,5 @@
 
-``class`` CameraShaker
+``class``
 
 Namespace: _none_
 

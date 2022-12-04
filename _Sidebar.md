@@ -4,7 +4,7 @@
 	* [Public Properties](https://github.com/S-LucasSerrano/CameraShaker/wiki/CameraShaker#public-properties)
 	* [Public Methods](https://github.com/S-LucasSerrano/CameraShaker/wiki/CameraShaker#public-properties)
 		* [AddShake](https://github.com/S-LucasSerrano/CameraShaker/wiki/CameraShaker.AddShake)
-		* [AddLimitedShake](https://github.com/S-LucasSerrano/CameraShaker/wiki/CameraShake.AddLimitedShake)
+		* [AddLimitedShake](https://github.com/S-LucasSerrano/CameraShaker/wiki/CameraShaker.AddLimitedShake)
 		* [SetShake](https://github.com/S-LucasSerrano/CameraShaker/wiki/CameraShake.SetShake)
 		* [AddShakeByDistance](https://github.com/S-LucasSerrano/CameraShaker/wiki/CameraShake.AddShakeByDistance)
 	* Definitions

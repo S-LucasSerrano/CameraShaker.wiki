@@ -3,7 +3,7 @@
 	* [Inspector Properties](https://github.com/S-LucasSerrano/CameraShaker/wiki/CameraShaker#inspector)
 	* [Public Properties](https://github.com/S-LucasSerrano/CameraShaker/wiki/CameraShaker#public-properties)
 	* [Public Methods](https://github.com/S-LucasSerrano/CameraShaker/wiki/CameraShaker#public-properties)
-		* [AddShake](https://github.com/S-LucasSerrano/CameraShaker/wiki/CameraShake.AddShake)
+		* [AddShake](https://github.com/S-LucasSerrano/CameraShaker/wiki/CameraShaker.AddShake)
 		* [AddLimitedShake](https://github.com/S-LucasSerrano/CameraShaker/wiki/CameraShake.AddLimitedShake)
 		* [SetShake](https://github.com/S-LucasSerrano/CameraShaker/wiki/CameraShake.SetShake)
 		* [AddShakeByDistance](https://github.com/S-LucasSerrano/CameraShaker/wiki/CameraShake.AddShakeByDistance)

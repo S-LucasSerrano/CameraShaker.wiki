@@ -46,9 +46,9 @@ Inherits from: [MonoBehaviour](https://docs.unity3d.com/ScriptReference/MonoBeha
 | Method| Description |
 |-|-|
 | [AddShake](https://github.com/S-LucasSerrano/CameraShaker/wiki/CameraShaker.AddShake) | Increase the amount of camera shake. |
-| [AddLimitedShake]() | Increase the cam shake, but never more than a max value. |
-| [SetShake]() | Sets camera shake to a specific value. |
-| [AddShakeByDistance]() | Shake the camera based on its distance to a point. |
+| [AddLimitedShake](https://github.com/S-LucasSerrano/CameraShaker/wiki/CameraShaker.AddLimitedShake) | Increase the cam shake, but never more than a max value. |
+| [SetShake](https://github.com/S-LucasSerrano/CameraShaker/wiki/CameraShaker.SetShake) | Sets camera shake to a specific value. |
+| [AddShakeByDistance](https://github.com/S-LucasSerrano/CameraShaker/wiki/CameraShaker.AddShakeByDistance) | Shake the camera based on its distance to a point. |
 
 ***
 

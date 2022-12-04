@@ -2,8 +2,8 @@
 ``Method``
 | Overload | Description |
 |-|-|
-| [AddLimitedShake(float)](#AddLimitedShake(float)) |  Set the camera shake to a value, only if it is not already more than that. |
-| [AddLimitedShake(float, float)](#AddLimitedShake(float,float)) | Increase the cam shake by a value, but never more than a max. |
+| [AddLimitedShake(float)](##AddLimitedShake(float)) |  Set the camera shake to a value, only if it is not already more than that. |
+| [AddLimitedShake(float, float)](##AddLimitedShake(float,float)) | Increase the cam shake by a value, but never more than a max. |
 
 ---
 

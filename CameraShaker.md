@@ -21,7 +21,7 @@ The Camera Shaker component has the following properties in the inspector window
 
 # Scripting
 
-CameraShaker ``class``
+``class`` CameraShaker
 
 Namespace: _none_
 

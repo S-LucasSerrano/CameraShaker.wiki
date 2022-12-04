@@ -1,13 +1,12 @@
-# ShakeByDistanceData
 ``struct``
 
 NameSpace: _none_
 
 Info used by the AddShakeByDistance() function of the [CameraShaker](https://github.com/S-LucasSerrano/CameraShaker/wiki/CameraShaker).
 
-## Inspector
+# Inspector
 You can add a public instance of ``ShakeByDistanceData`` or add the attribute ``[SerializeField]`` to any of your Monobehaviour to make it editable from the inspector.
-### Properties
+## Properties
 | Property | Description |
 |-|-|
 | Min Distance | Min distance to have in count. |

@@ -1,7 +1,7 @@
 # [CameraShaker](https://github.com/S-LucasSerrano/CameraShaker/wiki/CameraShaker).ShakeType
 ``enum``
 
-Types of shake displacement. The CameraShaker component uses it to determine if the shake moves or rotates the camera on each axis.
+Types of shake displacement. The CameraShaker component uses it to determine if the shake moves or rotates the camera on the different axles.
 
 ## Fields
 | Field | Description |

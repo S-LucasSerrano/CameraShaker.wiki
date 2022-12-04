@@ -33,7 +33,7 @@ Inherits from: [MonoBehaviour](https://docs.unity3d.com/ScriptReference/MonoBeha
 |-|-|-|
 | Trauma | ``float`` | ``{ get; }`` Current amount of shake. |
 | Shaking | ``bool`` | ``{ get; }`` True while the object is shaking. |
-| ShakeType | [``ShakeType``]() | ``{ get; set; }`` Does the camera shake in 3D or 2D? |
+| ShakeType | [``ShakeType``](https://github.com/S-LucasSerrano/CameraShaker/wiki/CameraShaker.ShakeType) | ``{ get; set; }`` Does the camera shake in 3D or 2D? |
 | MaxShake | ``Vector3`` | ``{ get; set; }`` Max shake displacement in all axles. |
 | XMaxShake | ``float`` | ``{ get; set; }`` Max shake displacement in the X axis. |
 | YMaxShake | ``float`` | ``{ get; set; }`` Max shake displacement in the Y axis. |

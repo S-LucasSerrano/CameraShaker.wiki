@@ -95,4 +95,4 @@ public void AddShakeByDistance(Vector3 origin, ShakeByDistanceData data);
 | Parameter | Type | Description |
 |-|-|-|
 | origin | ``Vector3`` | The shake is added based on the distance between the camera and this point. |
-| data | [``ShakeByDistanceData``]() | Data struct that defines how to calculate the magnitude to add. |
+| data | [``ShakeByDistanceData``](https://github.com/S-LucasSerrano/CameraShaker/wiki/ShakeByDistanceData) | Data struct that defines how to calculate the magnitude to add. |

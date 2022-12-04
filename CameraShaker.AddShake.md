@@ -2,11 +2,11 @@
 ``Method``
 | Overload | Description |
 |-|-|
-| [AddShake(string)](#AddShake(string)) | Increase the amount of camera shake. |
+| [AddShake(float)](#AddShake(float)) | Increase the amount of camera shake. |
 
 ---
 
-## AddShake(string)
+## AddShake(float)
 Increase the amount of camera shake.
 ````c#
 public void AddShake(float magnitude);

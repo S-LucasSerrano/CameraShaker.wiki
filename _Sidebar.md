@@ -9,4 +9,4 @@
 		* [AddShakeByDistance](https://github.com/S-LucasSerrano/CameraShaker/wiki/CameraShake.AddShakeByDistance)
 	* Definitions
 		* [ShakeType](https://github.com/S-LucasSerrano/CameraShaker/wiki/CameraShaker.ShakeType)
-* [ShakeByDistanceData]()
+* [ShakeByDistanceData](https://github.com/S-LucasSerrano/CameraShaker/wiki/ShakeByDistanceData)

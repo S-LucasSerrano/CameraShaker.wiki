@@ -1,6 +1,6 @@
 ``struct``
 
-NameSpace: _none_
+namespace: _none_
 
 Info used by the [AddShakeByDistance()](https://github.com/S-LucasSerrano/CameraShaker/wiki/CameraShake.AddShakeByDistance) function of the [CameraShaker](https://github.com/S-LucasSerrano/CameraShaker/wiki/CameraShaker).
 

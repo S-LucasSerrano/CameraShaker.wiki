@@ -1,7 +1,12 @@
+
+``class`` CameraShaker
+
+Namespace: _none_
+
+Inherits from: [MonoBehaviour](https://docs.unity3d.com/ScriptReference/MonoBehaviour.html)
+
 ***
-
 # Inspector
-
 ## Properties
 The Camera Shaker component has the following properties in the inspector window:
 
@@ -20,13 +25,6 @@ The Camera Shaker component has the following properties in the inspector window
 ***
 
 # Scripting
-
-``class`` CameraShaker
-
-Namespace: _none_
-
-Inherits from: [MonoBehaviour](https://docs.unity3d.com/ScriptReference/MonoBehaviour.html)
-
 ## Properties
 
 | Property | Type | Description |

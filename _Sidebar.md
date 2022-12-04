@@ -1,5 +1,5 @@
 * [Home]()
-* [CameraShaker]()
+* [CameraShaker](https://github.com/S-LucasSerrano/CameraShaker/wiki/CameraShaker)
 	* [Inspector Properties]()
 	* [Public Properties]()
 	* [Public Methods]()

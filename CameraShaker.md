@@ -1,7 +1,7 @@
 
 ``class``
 
-Namespace: _none_
+namespace: _none_
 
 Inherits from: [MonoBehaviour](https://docs.unity3d.com/ScriptReference/MonoBehaviour.html)
 

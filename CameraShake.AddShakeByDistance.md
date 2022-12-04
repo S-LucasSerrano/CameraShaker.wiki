@@ -1,13 +1,15 @@
 # [CameraShaker](https://github.com/S-LucasSerrano/CameraShaker/wiki/CameraShaker).AddShakeByDistance
 ``Method``
-Increase the amount of camera shake.
+Shake the camera based on the distance to a point.
 | Overload | Description |
 |-|-|
-| [AddShakeByDistance(Vector3, float, float, float, float, AnimationCurve)]() | Increase the amount of camera shake. |
+| [AddShakeByDistance(Vector3, float, float, float, float, AnimationCurve)]() | Using a curve to define the amount of shake over distance. |
 
 ---
 
-## AddShakeByDistance(Vector3, float, float, float, float, AnimationCurve
+## AddShakeByDistance(Vector3, float, float, float, float, AnimationCurve)
+Shake the camera based on the distance to a point.
+- Using a curve to define the amount of shake over distance.
 
 ````c#
 public void AddShakeByDistance(Vector3 origin, float minDistance, float maxDistance, float minMagnitude, float maxMagnitude, AnimationCurve distanceToShakeMappingCurve);

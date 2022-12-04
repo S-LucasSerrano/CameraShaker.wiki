@@ -6,7 +6,7 @@
 		* [AddShake](https://github.com/S-LucasSerrano/CameraShaker/wiki/CameraShaker.AddShake)
 		* [AddLimitedShake](https://github.com/S-LucasSerrano/CameraShaker/wiki/CameraShaker.AddLimitedShake)
 		* [SetShake](https://github.com/S-LucasSerrano/CameraShaker/wiki/CameraShaker.SetShake)
-		* [AddShakeByDistance](https://github.com/S-LucasSerrano/CameraShaker/wiki/CameraShaker.AddShakeByDistance)
+		* [AddShakeByDistance](https://github.com/S-LucasSerrano/CameraShaker/wiki/CameraShake.AddShakeByDistance)
 	* Definitions
 		* [ShakeType](https://github.com/S-LucasSerrano/CameraShaker/wiki/CameraShaker.ShakeType)
 * [ShakeByDistanceData]()

@@ -79,3 +79,18 @@ public void AddShakeByDistance(Vector3 origin, float minDistance, float maxDista
 | origin | ``Vector3`` | The shake is added based on the distance between the camera and this point. |
 | minDistance | ``float`` | If ``origin`` is under this distance, 1 magnitude is added. |
 | maxDistance | ``float`` | If ``origin`` is over this distance, 0 magnitude is added. |
+
+
+---
+## AddShakeByDistance(Vector3, ShakeByDistanceData)
+Shake the camera based on the distance to a point.
+- Using a data struct that defines how to calculate the magnitude to add.
+````c#
+public void AddShakeByDistance(Vector3 origin, ShakeByDistanceData data);
+````
+
+### Parameters
+| Parameter | Type | Description |
+|-|-|-|
+| origin | ``Vector3`` | The shake is added based on the distance between the camera and this point. |
+| data | [``ShakeByDistanceData``]() | Data struct that defines how to calculate the magnitude to add. |

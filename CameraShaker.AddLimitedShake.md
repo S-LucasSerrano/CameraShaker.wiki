@@ -2,12 +2,12 @@
 ``Method``
 | Overload | Description |
 |-|-|
-| [AddLimitedShake(float)](##AddLimitedShake(float)) |  Set the camera shake to a value, only if it is not already more than that. |
-| [AddLimitedShake(float, float)](##AddLimitedShake(float,float)) | Increase the cam shake by a value, but never more than a max. |
+| [AddLimitedShake(float)]() |  Set the camera shake to a value, only if it is not already more than that. |
+| [AddLimitedShake(float, float)]() | Increase the cam shake by a value, but never more than a max. |
 
 ---
 
-## AddLimitedShake(float)
+## AddLimitedShake (float)
 Increase the cam shake by a value, but never more than a max.
 ````c#
 public void AddLimitedShake(float magnitude);
@@ -20,7 +20,7 @@ public void AddLimitedShake(float magnitude);
 
 ---
 
-## AddLimitedShake(float,float)
+## AddLimitedShake (float, float)
 Set the camera shake to a value, only if it is not already more than that.
 ````c#
 public void AddLimitedShake(float magnitude);
@@ -30,3 +30,4 @@ public void AddLimitedShake(float magnitude);
 | Parameter | Type | Description |
 |-|-|-|
 | magnitude | ``float`` | The amount of shake to be added. Must be between 0 and 1. |
+| max | ``float`` | The shake can only add to be as high as this value. |

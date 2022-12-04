@@ -25,7 +25,7 @@ The Camera Shaker component has the following properties in the inspector window
 ***
 
 # Scripting
-## Properties
+## Public Properties
 
 | Property | Type | Description |
 |-|-|-|

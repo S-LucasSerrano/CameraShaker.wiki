@@ -1,5 +1,6 @@
 # [CameraShaker](https://github.com/S-LucasSerrano/CameraShaker/wiki/CameraShaker).AddShake
 ``Method``
+Increase the amount of camera shake.
 | Overload | Description |
 |-|-|
 | [AddShake(float)](#AddShake(float)) | Increase the amount of camera shake. |
@@ -7,7 +8,6 @@
 ---
 
 ## AddShake(float)
-Increase the amount of camera shake.
 ````c#
 public void AddShake(float magnitude);
 ````

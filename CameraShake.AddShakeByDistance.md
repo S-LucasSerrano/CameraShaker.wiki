@@ -9,7 +9,7 @@ Shake the camera based on the distance to a point.
 | [AddShakeByDistance(Vector3, float, float, float, float)](#addshakebydistancevector3-float-float-float-float) | Reducing the shake linearly with the distance. |
 | [AddShakeByDistance(Vector3, float, float, AnimationCurve)](#addshakebydistancevector3-float-float-animationcurve) | Adding shake between 0 and 1 and using a curve to define the amount of shake over distance. |
 | [AddShakeByDistance(Vector3, float, float)](#addshakebydistancevector3-float-float) | Adding shake between 0 and 1 and Reducing the shake linearly with the distance. |
-| [AddShakeByDistance(Vector3, ShakeByDistanceData)](#addshakebydistancevector3-shakebydistancedata) | Using a data struct that defines how to calculate the magnitude to add. |
+| [AddShakeByDistance(Vector3, ShakeByDistanceData)](#addshakebydistancevector3-shakebydistancedata) | Using a data struct that defines how to calculate the magnitude to add.|
 
 
 ---

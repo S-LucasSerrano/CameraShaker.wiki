@@ -8,7 +8,7 @@
 ---
 
 ## AddLimitedShake (float)
-Increase the cam shake by a value, but never more than a max.
+Set the camera shake to a value, only if it is not already more than that.
 ````c#
 public void AddLimitedShake(float magnitude);
 ````
@@ -21,7 +21,7 @@ public void AddLimitedShake(float magnitude);
 ---
 
 ## AddLimitedShake (float, float)
-Set the camera shake to a value, only if it is not already more than that.
+Increase the cam shake by a value, but never more than a max.
 ````c#
 public void AddLimitedShake(float magnitude, float max);
 ````

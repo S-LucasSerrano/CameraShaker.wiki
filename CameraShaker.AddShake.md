@@ -1,5 +1,6 @@
 # [CameraShaker](https://github.com/S-LucasSerrano/CameraShaker/wiki/CameraShaker).AddShake
 ``Method``
+
 Increase the amount of camera shake.
 | Overload | Description |
 |-|-|

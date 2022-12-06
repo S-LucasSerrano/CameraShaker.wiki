@@ -27,7 +27,7 @@ public void AddShakeByDistance(Vector3 origin, float minDistance, float maxDista
 | maxDistance | ``float`` | If ``origin`` is over this distance, ``maxMagnrtude`` is added. |
 | minMagnitude | ``float`` | Magnitude added when ``origin`` is over ``maxDistance``. |
 | maxMagnitude | ``float`` | Magnitude added when ``origin`` is under ``minDistance``. |
-| distanceToShakeMappingCurve| ``AnimationCurve`` | Curve that defines how much magnitude is added over distance. Is expected to go from (0,1) to (1,0). |
+| distanceToShakeMappingCurve| ``AnimationCurve`` | Curve that defines how much magnitude is added over distance. Is expected to go from (0,1) to (1,0). The X axis is distance (0 = minDis and 1 = maxDis.). The Y axis is magnitude (0 = minShake and 1 = maxShake). |
 
 
 ---
@@ -63,7 +63,7 @@ public void AddShakeByDistance(Vector3 origin, float minDistance, float maxDista
 | origin | ``Vector3`` | The shake is added based on the distance between the camera and this point. |
 | minDistance | ``float`` | If ``origin`` is under this distance, 1 magnitude is added. |
 | maxDistance | ``float`` | If ``origin`` is over this distance, 0 magnitude is added. |
-| distanceToShakeMappingCurve| ``AnimationCurve`` | Curve that defines how much magnitude is added over distance. Is expected to go from (0,1) to (1,0). |
+| distanceToShakeMappingCurve| ``AnimationCurve`` | Curve that defines how much magnitude is added over distance. Is expected to go from (0,1) to (1,0). The X axis is distance (0 = minDis and 1 = maxDis.). The Y axis is magnitude (0 = minShake and 1 = maxShake). |
 
 
 ---

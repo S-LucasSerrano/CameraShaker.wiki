@@ -2,7 +2,7 @@
 
 This is a simple and easy-to-use Unity component to add juice and game feel to your games. This component shakes the camera using, instead of just random directions, the direction extracted from a perlin noise map. Making each movement feel more connected to the next one, and the shake overall, more fiscal and organic.
 
-It was made following the tips of this amazing talk by Squirrel Eiserloh: [www.youtube.com](https://www.youtube.com/watch?v=tu-Qe66AvtY&list=PLBJR0H4rFtvNiYaPg23POOJRNl3oXZZJ0&index=4&t=295s).
+It was made following the tips of this amazing talk by Squirrel Eiserloh: [Waht the youtube video](https://www.youtube.com/watch?v=tu-Qe66AvtY&list=PLBJR0H4rFtvNiYaPg23POOJRNl3oXZZJ0&index=4&t=295s).
 
 Download the Unity Package from [GitHub](https://github.com/S-LucasSerrano/CameraShaker) or [Itch.io](). You only need to download the Unity Package (.unitypackage) to import it into your project. Then, from Unity go to `Assets > Import Package > Custom Package`, and choose the downloaded file.
 

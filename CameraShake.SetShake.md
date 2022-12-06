@@ -1,5 +1,7 @@
 # [CameraShaker](https://github.com/S-LucasSerrano/CameraShaker/wiki/CameraShaker).SetShake
 ``Method``
+
+Sets camera shake to a specific value.
 | Overload | Description |
 |-|-|
 | [SetShake(float)](#SetShake(float)) | Sets camera shake to a specific value. |
@@ -7,7 +9,6 @@
 ---
 
 ## SetShake(float)
-Sets camera shake to a specific value.
 ````c#
 public void SetShake(float magnitude);
 ````

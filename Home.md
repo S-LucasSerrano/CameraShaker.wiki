@@ -10,4 +10,4 @@ Once you've added the files to your project, add the component by selecting your
 
 This component moves and rotates the camera in local space. So if you want to move or rotate it with other components you should make the camera child of an empty game object and move/rotate that one instead, letting the Camera Shaker be the only one moving the camera directly.
 
-See more about the Camera Shaker component here: [Wiki/CameraShaker](https://github.com/S-LucasSerrano/CameraShaker/wiki/CameraShaker).
+Read the documentation for the Camera Shaker component here: [Wiki/CameraShaker](https://github.com/S-LucasSerrano/CameraShaker/wiki/CameraShaker).
